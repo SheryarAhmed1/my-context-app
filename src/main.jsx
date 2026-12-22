@@ -2,12 +2,12 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.jsx'
-import { ThemeProvider } from './ThemeContext.jsx'
-import { LocationProvider } from './Context.jsx'
+import { ThemeProvider } from './Components/ThemeContext.jsx'
+import { LocationProvider } from './Components/Context.jsx'
 
 createRoot(document.getElementById('root')).render(
 
-  <LocationProvider>
+  <LocationProvider >
     <ThemeProvider>
       <App />
     </ThemeProvider>
