@@ -1,14 +1,14 @@
-import { useContext } from "react";
-import { CityContext, CountryContext } from "./CityContext"
+import { useLocation } from "./Context"
 
 const GrandChild = () => {
+    const { location, changeLocation } = useLocation();
 
-    const { city, setCity } = useContext(CityContext);
-    const country = useContext(CountryContext);
     return (
         <div>
-            <h3>I live in {city}, {country}!</h3>
-            <button onClick={() => setCity('Rawalpindi')}>Change City</button>
+            <h3>I live in {location}!</h3>
+            <button
+                className="bg-blue-500 rounded text-white font-bold px-2 py-1 m-5 active:scale-95"
+                onClick={changeLocation}>Toggle City</button>
 
         </div>
     )

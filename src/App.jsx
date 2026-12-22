@@ -1,19 +1,14 @@
-import { useState } from 'react';
-import { CityContext, CountryContext } from './CityContext';
-import GrandChild from './GrandChild';
 import Child from './Child';
+import Navbar from './Navbar';
 
 function App() {
-  const [city, setCity] = useState('Islamabad');
-
   return (
-    <CountryContext value="Pakistan">
-      <CityContext value={{ city, setCity }}>
-        <h1>This is App Component</h1>
-        <Child />
-      </CityContext>
-    </CountryContext>
+    <div>
+      <Navbar />
+      <h1 className="p-10 text-2xl">Main App Content</h1>
+    <Child />
+    </div>
   );
 }
 
-export default App
+export default App;
