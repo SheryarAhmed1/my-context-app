@@ -195,7 +195,4 @@ const Products = () => {
     );
 };
 
-//  <CityContext value={{ location, changeLocation }}>
-//             {children}
-//         </CityContext>
 export default Products;

@@ -1,10 +1,8 @@
 import { useTheme } from './ThemeContext';
 import {ShoppingCart} from 'lucide-react';
-// import { items } from './Products';
 
 const Navbar = () => {
     const { theme, toggleTheme } = useTheme();
-    // const num = useContext(items)
     
     return (
         <nav className={`py-3 px-12 flex justify-between list-none items-center transition duration-400 ${theme === 'Light' ? 'bg-slate-200 text-black' : 'bg-slate-800 text-white'}`}>
