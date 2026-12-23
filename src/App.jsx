@@ -1,13 +1,19 @@
-import Child from './Components/Child';
 import Navbar from './Components/Navbar';
+import Products from './Components/Products';
+// import CartContext from './Components/CartContext';
+// import Reducer from './Components/Reducer';
 
 function App() {
   return (
-    <div>
+    <div className="min-h-screen bg-gray-50">
       <Navbar />
-      <h1 className="p-10 text-2xl">Main App Content</h1>
-      <Child />
-    </div>
+
+      <Products />
+
+      {/* <CartContext /> */}
+
+      {/* <Reducer /> */ }
+    </div >
   );
 }
 
